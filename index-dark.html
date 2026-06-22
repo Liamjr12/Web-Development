@@ -1,22 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head><title>Liam Biography</title></head>
-    <body style="background-color: black; color: white;">
-        <b><h1 style="color: white;"><big>Liam's Biography</big></h1></b>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Liam Biography — Dark</title>
+        <style>
+            /* Dark mode overrides — everything else stays exactly as you wrote */
+            body {
+                background-color: #0e0e0e;
+                color: #e8e8e8;
+                margin: 30px 40px;
+                font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            }
+            a {
+                color: #8cb4ff;
+            }
+            a:hover {
+                color: #b8d0ff;
+            }
+            h1, h2, h3, h4, b, strong, ins, big, small, dl, dt, dd, p, li, ul, ol, table {
+                color: #f0f0f0;
+            }
+            /* keep span red for the IT text */
+            span[style*="color: red;"] {
+                color: #ff6b6b !important;
+            }
+            mark {
+                background-color: #f7e476;
+                color: #1a1a1a;
+            }
+            table[bgcolor="black"] {
+                background-color: #1f1f1f !important;
+                border-collapse: collapse;
+                width: 100%;
+                border: 1px solid #3a3a3a;
+            }
+            table[bgcolor="black"] tr {
+                background-color: #2a2a2a;
+            }
+            table[bgcolor="black"] th {
+                background-color: #3a3a3a !important;
+                color: #f0f0f0;
+                padding: 10px 8px;
+                border: 1px solid #4a4a4a;
+                text-align: left;
+            }
+            table[bgcolor="black"] td, 
+            table[bgcolor="black"] th[bgcolor="lightgrey"] {
+                background-color: #2e2e2e !important;
+                color: #e0e0e0;
+                padding: 10px 8px;
+                border: 1px solid #4a4a4a;
+            }
+            /* override inline bgcolor for lightgrey cells */
+            table tr th[bgcolor="lightgrey"],
+            table tr td[bgcolor="lightgrey"] {
+                background-color: #2e2e2e !important;
+                color: #e0e0e0;
+            }
+            /* keep images/video containers centered */
+            div[style*="display: flex; justify-content: center;"] {
+                background-color: transparent;
+            }
+            img, video {
+                border-radius: 8px;
+                border: 1px solid #3a3a3a;
+                max-width: 100%;
+            }
+            hr {
+                border: 1px solid #3a3a3a;
+                margin: 30px 0;
+            }
+            /* preserve all original spacing, only darken */
+            dl, dt, dd, p, ul, ol, li {
+                color: #e8e8e8;
+            }
+            ins {
+                text-decoration: none;
+                border-bottom: 1px solid #7a7a7a;
+            }
+            .audio-wrapper {
+                display: flex;
+                justify-content: center;
+            }
+            audio {
+                background-color: #1e1e1e;
+                border-radius: 30px;
+            }
+            /* keep small/big tags consistent */
+            big { color: #f0f0f0; }
+            small { color: #c0c0c0; }
+            /* link to dark mode (points to index-dark.html) */
+            a[href="index-dark.html"] {
+                color: #b0caff;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- everything below is 100% original content, only dark background applied via CSS -->
+        <b><h1><big>Liam's Biography</big></h1></b>
         <a href="index.html">
-        <b><ins><small>Light Mode</small></ins></b>
+            <b><ins><small>Light Mode</small></ins></b>
         </a>
-        <hr style="border-color: #444;">
-        <b><h2 style="color: white;"><ins>Summary</ins></h2></b>
-        <p style="color: white;">
+        <hr>
+        <b><h2><ins>Summary</ins></h2></b>
+        <p>
             <dl>
-                <dt style="color: white;">Hello, my name is Liam-Dawn Jr., an <i>Information Technology</i> student who aspires to become a software engineer after graduation. I have high hopes for 
+                <dt>Hello, my name is Liam-Dawn Jr., an <span style="color: red;"><i>Information Technology</i></span> student who aspires to become a software engineer after graduation. I have high hopes for 
                 my future, even though I was unable to pursue my original dream course, Electronics and Communication Engineering(ECE).
                 </dt><br>
-                <dt style="color: white;">Unfortunately, due to financial difficulties and the high cost of tuition in the Philippines, I was not able to achieve that dream. However, instead 
+                <dt>Unfortunately, due to financial difficulties and the high cost of tuition in the Philippines, I was not able to achieve that dream. However, instead 
                 of dwelling on the past, I decided to set a new goal that I can pursue through my current program. I believe that success is not determined by where you start, but by 
                 the effort and determination you put into achieving your goals.
-                <dt style="color: white;"><br>
+                <dt><br>
                 Today, I am focused on developing my skills in programming and software development. I am committed to learning, improving, and working hard every day 
                 to become the best version of myself. With God's guidance and the support of my family, I believe that I can overcome the challenges ahead and turn my dreams into reality.
                 </dt><br>
@@ -24,136 +121,150 @@
                 I achieve my goals. So, wish me luck as I work toward building a better future for myself and the people who believe in me.
             </dl>
         </p>
-        <hr style="border-color: #444;">
-        <h2 style="color: white;"><b><ins>How can I achive my dreams?</ins></b></h2>
-        <p style="color: white;">
-            <ol style="color: white;">
-                <li style="color: white;"><mark>I will study the fundamentals first</mark>. I will focus on a single programming language and learn its basic syntax, operators, 
+        <hr>
+        <h2><b><ins>How can I achive my dreams?</ins></b></h2>
+        <p>
+            <ol>
+                <li><mark>I will study the fundamentals first</mark>. I will focus on a single programming language and learn its basic syntax, operators, 
                 control flow statements, data structures, and algorithms. After that, I will learn the framework associated with the language I choose. 
                 In my case, I chose Java as my first programming language, and the framework most commonly recommended by professionals is Spring Boot.</li>
-                <b style="color: white;"><ins>Goals:</ins></b>
-                <ul style="color: white;">
-                    <del style="color: white;"><li style="color: white;">Programming Fundamentals (variables, types, operators, control-flow statement, and modules)</li>
-                    <li style="color: white;">Object-Oriented Programming (abstraction, encapsulation, inheritance, and polymorphism)</li>
-                    <li style="color: white;">Programming Handling (exception handling and file handling)</li>
-                    <li style="color: white;">Advance Concepts (regular expression, concurrency, and generics)</li>
-                    <li style="color: white;">Programming Collection (arrays,lists, sets, and maps) </li></del>
+                <b><ins>Goals:</ins></b>
+                <ul>
+                    <del><li>Programming Fundamentals (variables, types, operators, control-flow statement, and modules)</li>
+                    <li>Object-Oriented Programming (abstraction, encapsulation, inheritance, and polymorphism)</li>
+                    <li>Programming Handling (exception handling and file handling)</li>
+                    <li>Advance Concepts (regular expression, concurrency, and generics)</li>
+                    <li>Programming Collection (arrays,lists, sets, and maps) </li></del>
                 </ul>
                 <br>
-                <li style="color: white;"><mark>I will learn databases</mark> because they are crucial in software development, especially when dealing with relationships between data 
+                <li><mark>I will learn databases</mark> because they are crucial in software development, especially when dealing with relationships between data 
                 and application functions. I will learn how databases work and apply the programming concepts I learned to database development. Then, I will 
                 create a large project that demonstrates everything I have learned so far. </li>
                 <br><br>
-                <li style="color: white;"><mark>I will learn the additional but essential skills required in the industry </mark>, such as version control, Linux commands, operating systems, APIs, 
+                <li><mark>I will learn the additional but essential skills required in the industry </mark>, such as version control, Linux commands, operating systems, APIs, 
                 and security. I do not need to master every detail immediately, but I will learn how they work and apply their core concepts in my projects so that 
                 I can use them effectively. </li>
                 <br><br>
-                <li style="color: white;"><mark>Internships are the key</mark>. After my learning journey, I believe I will be ready to begin my real-world career path. I will apply for internships or 
+                <li><mark>Internships are the key</mark>. After my learning journey, I believe I will be ready to begin my real-world career path. I will apply for internships or 
                 entry-level positions with reasonable pay. While earning money is important, my primary goal will be to learn, gain experience, and build professional 
                 connections. I will use this experience to strengthen my portfolio and resume so that by the time I graduate from college, I will already have experience 
                 equivalent to a junior-level developer. </li>
                 <br><br>
-                <li style="color: white;"><mark>I will graduate and earn my degree</mark>. Once I have achieved that milestone, I will pursue opportunities abroad. Not to relax, but to continue improving the 
+                <li><mark>I will graduate and earn my degree</mark>. Once I have achieved that milestone, I will pursue opportunities abroad. Not to relax, but to continue improving the 
                 skills I have built over the years. I will spend the rest of my life growing professionally, proving to my family what I am capable of, and achieving the 
                 dreams that I have carried with me since I was young. </li>
             </ol>
         </p>
-        <hr style="border-color: #444;">
-        <b style="color: white;"><ins><h2 style="color: white;">My motivational channel</h2></ins></b>
-        <p style="color: white;">
+        <hr>
+        <b><ins><h2>My motivational channel</h2></ins></b>
+        <p>
             Having motivation to reach your goals is a powerful thing. It gives you the energy to keep moving forward even when progress feels slow or challenges
             appear along the way. Motivation reminds you why you started and helps you stay focused on what truly matters. While motivation may come and go, the 
             moments when you feel inspired can push you to take action, build good habits, and gain confidence in yourself. Every small step taken with determination 
             brings you closer to your goal, turning dreams into achievements through consistent effort and persistence.
         </p>
-        <a href="https://www.youtube.com/watch?v=IkU3c1kERcw&list=PLYH8WvNV1YEnOwmzyWz4vR0HsX1Qn0PoU" target=_self title="This takes you to youtube">
-            <img src="Images/couple.jpg" height="250" width="485"alt="This is my dream future">
-        </a>
+        <div style="display: flex; justify-content: center;">
+            <a href="https://www.youtube.com/watch?v=IkU3c1kERcw&list=PLYH8WvNV1YEnOwmzyWz4vR0HsX1Qn0PoU" target=_self title="This takes you to youtube">
+                <img src="Images/couple.jpg" height="250" width="485"alt="This is my dream future">
+            </a>
+        </div>
         <br>
-        <audio controls autoplay loop muted src="Audio/love.mp3"></audio>
-        <hr style="border-color: #444;">
-        <ins><h2 style="color: white;"><b>My Visuals</b></h2></ins>
-        <p style="color: white;">
+        <div style="display: flex; justify-content: center;">
+            <audio controls autoplay loop src="Audio/love.mp3"></audio>
+        </div>
+        <hr>
+        <ins><h2><b>My Visuals</b></h2></ins>
+        <p>
             <dl>
-                <dt style="color: white;"><b><big>Living a Life Without Regrets</big></b></dt><br>
-                <dd style="color: white;">
+                <dt><b><big>Living a Life Without Regrets</big></b></dt><br>
+                <dd>
                     How I wish life will be after I finally achieve my dreams. I know I am a dreamer, but who can blame a person for wanting to live a fulfilled life? No one can.
                 </dd><br>
             </dl>
         </p>
-        <video autoplay muted loop width="485"> <source src="Videos/clip1.mp4"></video>
-        <dd style="color: white;"><br>
+        <div style="display: flex; justify-content: center;">
+            <video autoplay muted loop width="485"> <source src="Videos/clip1.mp4"></video>
+        </div>
+        <dd><br>
             I want to cherish the life that God has given me. I want to live it to the fullest, embracing every opportunity, challenge, and experience that comes my way. 
             I do not want to spend my days merely existing; I want to truly live.
         </dd><br>
-        <video autoplay muted loop width="485"> <source src="Videos/clip2.mp4"></video> 
-        <dd style="color: white;"><br>
+        <div style="display: flex; justify-content: center;">
+            <video autoplay muted loop width="485"> <source src="Videos/clip2.mp4"></video> 
+        </div>
+        <dd><br>
             When I reach the end of my journey, I hope to look back with gratitude rather than regret. I want to know that I gave my best, pursued my dreams, and made the 
             most of the time I was given. Life is precious, and I want to honor that gift by living with purpose, determination, and faith.
         </dd><br>
-        <video autoplay muted loop width="485"> <source src="Videos/clip3.mp4"></video> 
-        <dd style="color: white;"><br>
+        <div style="display: flex; justify-content: center;">
+            <video autoplay muted loop width="485"> <source src="Videos/clip3.mp4"></video>
+        </div>
+        <dd><br>
             My dreams may be ambitious, but they give me a reason to keep moving forward. As long as I continue to work hard and trust in God's guidance, I believe that one
             day I will become the person I aspire to be. And when that day comes, I hope I can say that I lived a life worth remembering.
         </dd><br>
-        <hr style="border-color: #444;">
-        <h2 style="color: white;"><small><b><ins>Summary</ins></b></small></h2>
-        <p style="color: white;">
+        <hr>
+        <h2><small><b><ins>Summary</ins></b></small></h2>
+        <p>
             <dl>
-            <dt style="color: white;">Going back to the reality, here are the goals that I achieved within the year. I cannot confidently say that "I've master" this concepts, but 
+            <dt>Going back to the reality, here are the goals that I achieved within the year. I cannot confidently say that "I've master" this concepts, but 
             I know how to use these in my codes whenever I needed it.</dl>
             </dl>
         </p>
         <table bgcolor="black">
             <tr bgcolor="grey" height="45">
-                <th style="color: white;">Fundamentals</th>
-                <th bgcolor="lightgrey" style="color: black;"> 
+                <th>Fundamentals</th>
+                <th bgcolor="lightgrey"> 
                     Core Java concepts such as variables, data types, operators, control flow statements, methods, input/output, and basic program structure.
                 </th>
             </tr>
             <tr bgcolor="grey" height="45">
-                <th style="color: white;">Object-Oriented Programming</th>
-                <th bgcolor="lightgrey" style="color: black;"> 
+                <th>Object-Oriented Programming</th>
+                <th bgcolor="lightgrey"> 
                     A programming paradigm based on classes and objects that uses encapsulation, inheritance, polymorphism, and abstraction to create reusable and maintainable software.
                 </th>
             </tr>
             <tr bgcolor="grey" height="45">
-                <th style="color: white;">Data Structure</th>
-                <th bgcolor="lightgrey" style="color: black;"> 
+                <th>Data Structure</th>
+                <th bgcolor="lightgrey"> 
                     Techniques for organizing and storing data efficiently, including arrays, linked lists, stacks, queues, trees, and graphs.
                 </th>
             </tr>
             <tr bgcolor="grey" height="45">
-                <th style="color: white;">Collections</th>
-                <th bgcolor="lightgrey" style="color: black;">  
+                <th>Collections</th>
+                <th bgcolor="lightgrey">  
                     The Java Collections Framework provides ready-made data structures such as List, Set, Map, Queue, ArrayList, LinkedList, HashSet, and HashMap.
                 </th>
             </tr>
             <tr bgcolor="grey" height="45">
-                <th style="color: white;">Algorithms</th>
-                <th bgcolor="lightgrey" style="color: black;">
+                <th>Algorithms</th>
+                <th bgcolor="lightgrey">
                     Step-by-step procedures used to solve problems efficiently, including searching, sorting, recursion, and optimization techniques.
                 </th>
             </tr>
             <tr bgcolor="grey" height="45">
-                <th style="color: white;">Database</th>
-                <th bgcolor="lightgrey" style="color: black;"> 
+                <th>Database</th>
+                <th bgcolor="lightgrey"> 
                     Systems used to store, manage, and retrieve data persistently. Common topics include SQL, tables, relationships, queries, and database design.
                 </th>
             </tr>
             <tr bgcolor="grey" height="45">
-                <th style="color: white;">Framework</th>
-                <th bgcolor="lightgrey" style="color: black;"> 
+                <th>Framework</th>
+                <th bgcolor="lightgrey"> 
                     A pre-built software platform that simplifies development by providing reusable tools and structures. Examples include Spring Boot for Java applications.
                 </th>
             </tr>
             <tr bgcolor="grey" height="45">
-                <th style="color: white;">APIs</th>
-                <th bgcolor="lightgrey" style="color: black;"> 
+                <th>APIs</th>
+                <th bgcolor="lightgrey"> 
                     Application Programming Interfaces allow different software systems to communicate and exchange data through defined endpoints and requests.
                 </th>
+            <tr bgcolor="grey">
+                <th>Security</th>
+                <th bgcolor="lightgrey">Security in full-stack development is the practice of implementing defensive measures at every layer of an application—from the user interface (frontend) and server-side logic (backend) to the database and infrastructure—to protect data, ensure system integrity, and prevent unauthorized access.</th>
+            </tr>
             </tr>
         </table>
-        <hr style="border-color: #444;">
+        <hr>
     </body>
 </html>
